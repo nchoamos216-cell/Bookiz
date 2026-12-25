@@ -8,24 +8,12 @@ The platform provides a complete booking experience, from service discovery to a
 
 ---
 
-## 📸 Preview
-
-### Public Service Catalog
-
-![Bookiz Homepage](bookiz-home.png)
-
-### Online Booking Process
-
-![Bookiz Booking Form](bookiz-booking.png)
-
----
-
 ## ✨ Key Features
 
 ### 🛍️ Service Management
 - Display services with descriptions, prices, and durations.
 - Create, update, and delete services.
-- Organize a professional online service catalog.
+- Manage an online service catalog.
 
 ### 📅 Online Booking
 - Select a service.
@@ -87,8 +75,6 @@ The platform is designed with future expansion in mind, including support for ad
 ---
 
 ## 🚀 Live Application
-
-Explore Bookiz:
 
 **https://bookiz.onrender.com**
 
